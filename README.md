@@ -1,6 +1,6 @@
 # Awesome-Unified-Data-Schema-Modeling
 
-# Top Unified Data Schema & Modeling Ecosystem
+## Top Unified Data Schema & Modeling Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Open Standards, Semantic Layers & Self-Hosted Metadata Platforms*  
