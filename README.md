@@ -46,39 +46,39 @@ The global data modeling, metadata management, and semantic layer market is esti
 
 ## 🧩 Open-Source GitHub Projects
 
-- **[Cube](https://github.com/cube-js/cube)** [![GitHub stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+- **[Cube](https://github.com/cube-js/cube)** [![GitHub_Stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
   **Universal semantic layer for building data applications** (Apache 2.0)—centralizes data modeling, access control, and caching across BI tools, AI agents, and embedded analytics. **Best for**: teams wanting a headless semantic layer with GraphQL, SQL, and REST APIs.
 
-- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub_Stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
   **Open context layer for data and AI** (Apache 2.0)—unified metadata store for discovery, collaboration, and governance. **Capabilities**: centralized metadata store, data quality rules, lineage, and **AI-agent access** via MCP server. **Best for**: teams wanting a modern metadata platform with AI-agent integration.
 
-- **[dbt Core](https://github.com/dbt-labs/dbt-core)** [![GitHub stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+- **[dbt Core](https://github.com/dbt-labs/dbt-core)** [![GitHub_Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
   **Open-source data transformation framework** (Apache 2.0)—enables analytics engineers to transform data in warehouses using modular SQL, version control, and schema tests. **Best for**: teams wanting code-first SQL modeling and automated schema testing.
 
-- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
+- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub_Stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
   **Open-source AI data catalog** (Apache 2.0)—originally built at LinkedIn, powers data discovery at thousands of organizations. **Capabilities**: unified metadata graph, real-time streaming or batch ingestion, GraphQL/OpenAPI APIs, Python/Java SDKs, CLI tools, and business glossary linked to technical lineage. **Best for**: teams wanting a developer-first metadata platform with rich APIs and active community.
 
-- **[CloudEvents](https://github.com/cloudevents/spec)** [![GitHub stars](https://img.shields.io/github/stars/cloudevents/spec?style=social&color=white)](https://github.com/cloudevents/spec/stargazers)  
+- **[CloudEvents](https://github.com/cloudevents/spec)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudevents/spec?style=social&color=white)](https://github.com/cloudevents/spec/stargazers)  
   **CNCF-graduated specification for describing event data**—common formats for interoperability across services, platforms, and systems. **Bindings**: AMQP, AVRO, HTTP, JSON, Kafka, MQTT, NATS, Protobuf, Webhook—all v1.0.2. **Best for**: teams building event-driven architectures wanting a standard event envelope.
 
-- **[Amundsen](https://github.com/amundsen-io/amundsen)** [![GitHub stars](https://img.shields.io/github/stars/amundsen-io/amundsen?style=social&color=white)](https://github.com/amundsen-io/amundsen/stargazers)  
+- **[Amundsen](https://github.com/amundsen-io/amundsen)** [![GitHub_Stars](https://img.shields.io/github/stars/amundsen-io/amundsen?style=social&color=white)](https://github.com/amundsen-io/amundsen/stargazers)  
   **Data discovery and metadata engine**—"Google search for data" using page-rank style search based on usage patterns. **Connectors**: Amazon Athena, Redshift, BigQuery, Hive, PostgreSQL, Snowflake, dbt, Kafka Schema Registry, and more. **Best for**: teams wanting usage-based data discovery with broad table connectors.
 
-- **[OpenLineage](https://github.com/OpenLineage/OpenLineage)** [![GitHub stars](https://img.shields.io/github/stars/OpenLineage/OpenLineage?style=social&color=white)](https://github.com/OpenLineage/OpenLineage/stargazers)  
+- **[OpenLineage](https://github.com/OpenLineage/OpenLineage)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenLineage/OpenLineage?style=social&color=white)](https://github.com/OpenLineage/OpenLineage/stargazers)  
   **Open lineage specification with JSON Schema and OpenAPI**—captures Run Events, Jobs, and Datasets with facets for extensibility. **Best for**: teams wanting vendor-neutral lineage capture across data pipelines.
 
-- **[Open Data Contract Standard (ODCS)](https://github.com/bitol-io/open-data-contract-standard)** [![GitHub stars](https://img.shields.io/github/stars/bitol-io/open-data-contract-standard?style=social&color=white)](https://github.com/bitol-io/open-data-contract-standard/stargazers)  
+- **[Open Data Contract Standard (ODCS)](https://github.com/bitol-io/open-data-contract-standard)** [![GitHub_Stars](https://img.shields.io/github/stars/bitol-io/open-data-contract-standard?style=social&color=white)](https://github.com/bitol-io/open-data-contract-standard/stargazers)  
   **Apache 2.0 data contract standard** under Linux Foundation AI & Data (graduated project)—machine-readable, version-controlled agreements between data producers and consumers with official JSON Schema validation. **Best for**: teams wanting machine-readable data contracts with SLA and quality guarantees.
 
-- **[Elastic Common Schema (ECS)](https://github.com/elastic/ecs)** [![GitHub stars](https://img.shields.io/github/stars/elastic/ecs?style=social&color=white)](https://github.com/elastic/ecs/stargazers)  
+- **[Elastic Common Schema (ECS)](https://github.com/elastic/ecs)** [![GitHub_Stars](https://img.shields.io/github/stars/elastic/ecs?style=social&color=white)](https://github.com/elastic/ecs/stargazers)  
   **Open specification for common fields in Elasticsearch**—defines a common set of fields for ingesting data, helping correlate logs, metrics, and security analytics. Converging with OpenTelemetry Semantic Conventions. **Best for**: teams wanting a vendor-neutral field naming standard for observability data.
 
-- **[OpenTelemetry Semantic Conventions](https://github.com/open-telemetry/semantic-conventions)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/semantic-conventions?style=social&color=white)](https://github.com/open-telemetry/semantic-conventions/stargazers)  
+- **[OpenTelemetry Semantic Conventions](https://github.com/open-telemetry/semantic-conventions)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/semantic-conventions?style=social&color=white)](https://github.com/open-telemetry/semantic-conventions/stargazers)  
   **Standard naming for spans, metrics, and attributes**—defines conventions for HTTP, database, messaging, RPC, and custom telemetry. **Best for**: teams instrumenting applications with OpenTelemetry wanting standardized attribute names.
 
 ### Additional Strong Open-Source Options
 
-- **AsyncAPI** — Specification for describing event-driven APIs (5,354 GitHub stars)—defines channels, messages, and schemas for Kafka, MQTT, AMQP, WebSockets [citation:4]. **Best for**: teams wanting schema definitions for event-driven APIs alongside OpenAPI for REST.
+- **AsyncAPI** — Specification for describing event-driven APIs (5,354 GitHub_Stars)—defines channels, messages, and schemas for Kafka, MQTT, AMQP, WebSockets [citation:4]. **Best for**: teams wanting schema definitions for event-driven APIs alongside OpenAPI for REST.
 - **Apache Avro** — Data serialization system with schema evolution support—schemas embedded in data, eliminating per-record overhead. **Best for**: teams needing schema evolution in streaming pipelines.
 - **JSON Schema** — IETF draft specification for describing and validating JSON data—media type `application/schema+json` . **Best for**: teams needing JSON validation at API boundaries.
 
@@ -101,7 +101,7 @@ Star the repo if you find it useful!
 - **dbt Cloud pricing has hidden usage dimensions**: **Starter $100/user/month** includes 15,000 models and 5,000 queried metrics—beyond that, overage charges apply [citation:23]. **Semantic Layer queries** incur additional charges beyond plan allocation [citation:23]. **Enterprise typically $200–$400/seat/month** with 100,000 models [citation:23].
 - **Segment's MTU pricing can surprise**: A 50,000-MTU app pays **$575/month**, not $120—the flat tier covers only 20% of usage [citation:12]. If most traffic is anonymous visitors who never log in, the MTU count tracks marketing reach, not customer count [citation:12].
 - **Monte Carlo's per-credit price is not public**: Consumption rates are published (1.75 credits/day for first 1,000 table monitors), but **the dollar price per credit is not**—third-party estimates put annual contracts at **$50,000–$300,000+** [citation:25]. Compute your daily credit burn before the sales call [citation:25].
-- **OpenMetadata is a younger project than DataHub**: 16,015 GitHub stars vs. DataHub's larger community—but it has active development and AI-agent integration [citation:22][citation:29]. Evaluate maturity against your requirements.
+- **OpenMetadata is a younger project than DataHub**: 16,015 GitHub_Stars vs. DataHub's larger community—but it has active development and AI-agent integration [citation:22][citation:29]. Evaluate maturity against your requirements.
 
 ---
 
