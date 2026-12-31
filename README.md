@@ -1,12 +1,20 @@
-# Awesome-Unified-Data-Schema-Modeling
+![Awesome Unified Data Schema & Modeling Banner](assets/banner.svg)
 
-## Top Unified Data Schema & Modeling Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Open Standards, Semantic Layers & Self-Hosted Metadata Platforms*  
+# 🗂️ Awesome Unified Data Schema & Modeling
+
+## Top Unified Data Schema, Semantic Layer & Metadata Management Ecosystem
+
+**Curated List of SaaS Data Platforms & Open-Source GitHub Projects**  
+*Focused on Open Data Standards, Semantic Layers, Data Contracts & Self-Hosted Metadata Catalogs*  
 **Last updated: March 2026**
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Unified Data Schema & Modeling**. These tools define how data is structured, named, and governed across systems—using open specifications like Elastic Common Schema (ECS), OpenTelemetry Semantic Conventions, CloudEvents, OpenLineage, and Open Data Contract Standard (ODCS) to create interoperability without vendor lock-in.
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Unified Data Schema & Modeling**. These tools define how data is structured, named, and governed across modern data stacks—using open specifications like Elastic Common Schema (ECS), OpenTelemetry Semantic Conventions, CloudEvents, OpenLineage, and Open Data Contract Standard (ODCS) to create interoperability without vendor lock-in.
 
 **Examples** include Elastic Common Schema, dbt Cloud, Snowflake, Databricks, Segment, RudderStack, Amundsen, DataHub, Atlan, Monte Carlo, and their open-source equivalents (the category leaders and notable projects).
 
@@ -20,54 +28,53 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
 
-## SaaS/Hosted Platforms
+## 🌐 Sector Overview & Market Dynamics
 
-- **[dbt Cloud](https://www.getdbt.com/)**  
-  **Data transformation and semantic layer platform**—defines models, metrics, and schema transformations in code. **Pricing**: **Developer Free** (1 seat, 3,000 models/month); **Starter $100/user/month** (up to 5 seats, 15,000 models, 5,000 queried metrics) [citation:23][citation:30]. **Enterprise custom** (typically $200–$400/seat/month, 100,000 models, 20,000 queried metrics, SSO/SCIM/RBAC) [citation:23]. **Semantic Layer**: queried metrics incur additional charges beyond plan allocation [citation:23]. **Best for**: data teams wanting version-controlled SQL transformations and a governed semantic layer—accepting per-seat and per-model pricing.
+The global data modeling, metadata management, and semantic layer market is estimated at **$12B–$18B+ annually** and growing rapidly as enterprises adopt AI-ready data architectures. The sector is **moderately fragmented**: cloud data platforms (Databricks, Snowflake) anchor storage and governance, while specialized tools (dbt Cloud, Atlan, Monte Carlo) and open-source specifications (OTel, OpenLineage, ODCS) compete across transformation, cataloging, and observability.
 
-- **[Snowflake](https://www.snowflake.com/)**  
-  **Cloud data warehouse with schema evolution and governance**—**Standard $2.00/credit**, **Enterprise $3.00/credit**, **Business Critical $4.00/credit** in US East [citation:26]. **Virtual warehouses** bill per second with a **one-minute minimum** on start/resume [citation:26]. **AI Features** bill in separate **AI Credits** ($2.00 global, $2.20 regional) that do **not** receive capacity discounts [citation:26]. **Best for**: enterprises wanting a mature warehouse with strong schema governance—accepting credit-based consumption pricing.
+## ☁️ SaaS/Hosted Platforms
 
-- **[Databricks](https://www.databricks.com/)**  
-  **Lakehouse platform with Unity Catalog for unified governance**—**SQL Serverless $0.70/DBU** (includes cloud instance cost), **SQL Classic $0.22/DBU**, **SQL Pro $0.55/DBU** [citation:11]. **Unity Catalog** provides centralized metadata, lineage, and access control across workspaces. **Best for**: teams wanting open formats (Delta Lake, Iceberg) with unified governance—accepting DBU-based pricing.
+| Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) | Best For |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **[Databricks](https://www.databricks.com/)** | Lakehouse platform with Unity Catalog for unified metadata, lineage, and access control. | Starts at $0.22/DBU (SQL Classic) | 14-day free trial (full platform) + Community Edition (15GB cluster) | $62B valuation ($3B+ ARR) | Teams wanting open formats (Delta Lake, Iceberg) with unified governance |
+| **[Snowflake](https://www.snowflake.com/)** | Cloud data warehouse with schema evolution, time travel, and centralized governance. | Starts at $2.00/credit (Standard, US East) | 30-day free trial with $400 in credits, no CC required | $55B+ market cap ($3.6B+ ARR) | Enterprises wanting a mature warehouse with strong schema governance |
+| **[dbt Cloud](https://www.getdbt.com/)** | Data transformation and semantic layer platform—defines models, metrics, and schema transformations in code. | Starts at $100/user/mo (Starter) | Developer Free: 1 seat, 3,000 models/mo | $4.2B valuation | Data teams wanting version-controlled SQL transformations and a governed semantic layer |
+| **[Segment](https://segment.com/)** | Customer data platform with Tracking Plans for automated event schema enforcement. | Starts at $120/mo (Team, up to 10,000 MTUs) | Free forever: up to 1,000 MTUs/mo, 2 sources | $3.2B acquisition (Twilio) | Product teams wanting schema governance for event data |
+| **[Monte Carlo](https://www.montecarlodata.com/)** | Data observability platform with automated schema change detection and table/query monitors. | Starts at ~$50,000/yr (est. entry annual contract) | 14-day guided POC trial (sales-assisted) | $1.6B valuation | Enterprises wanting automated data quality and schema monitoring |
+| **[Atlan](https://atlan.com/)** | Active metadata platform for data discovery, business glossary, lineage, and governance workflows. | Starts at ~$36,000/yr (est. entry annual contract) | 14-day guided demo / POC trial (sales-assisted) | $750M valuation | Enterprises wanting metadata discovery and governance across multiple catalogs |
+| **[RudderStack](https://www.rudderstack.com/)** | Warehouse-native customer data platform with tracking plans and JavaScript/Python transformations. | Starts at $265/mo (Growth, 1M events) | Free forever: 250K events/mo, 1 tracking plan, 5 transformations | $200M+ valuation | Teams wanting warehouse-native CDP with schema governance |
 
-- **[Segment](https://segment.com/)**  
-  **Customer data platform with tracking plans for schema enforcement**—**MTU-based pricing** (monthly tracked users, not events). **Free $0** (limited MTUs); **Team flat $120/month up to 10,000 MTUs**, then ~$11–$12 per additional 1,000 [citation:12]. **Example**: 50,000 MTUs = **$575/month** [citation:12]. **Tracking Plans** replace hand-kept event spreadsheets with validation code that stops typos from corrupting dashboards [citation:12]. **Best for**: product teams wanting schema governance for event data—accepting MTU-based pricing that tracks marketing reach if anonymous visitors are counted.
+## 🧩 Open-Source GitHub Projects
 
-- **[RudderStack](https://www.rudderstack.com/)**  
-  **Customer data platform with tracking plans and transformations**—**Free** (250K events/month); **Growth $265/month** (1M events); **Enterprise custom** [citation:13]. **Tracking Plans**: 1 plan/5 events on Free, unlimited plans/75 events on Growth, unlimited on Enterprise [citation:13]. **Transformations**: 5 on Free, 25 on Growth, unlimited on Enterprise [citation:13]. **Best for**: teams wanting warehouse-native CDP with schema governance—accepting event-based pricing.
+- **[Cube](https://github.com/cube-js/cube)** [![GitHub stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+  **Universal semantic layer for building data applications** (Apache 2.0)—centralizes data modeling, access control, and caching across BI tools, AI agents, and embedded analytics. **Best for**: teams wanting a headless semantic layer with GraphQL, SQL, and REST APIs.
 
-- **[Atlan](https://atlan.com/)**  
-  **Active metadata platform for data discovery and governance**—**no public pricing**; sales-negotiated. **Capabilities**: automatic crawling to register data assets, business glossary, lineage, and governance workflows. **Best for**: enterprises wanting metadata discovery and governance across multiple catalogs—accepting quote-based pricing.
+- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+  **Open context layer for data and AI** (Apache 2.0)—unified metadata store for discovery, collaboration, and governance. **Capabilities**: centralized metadata store, data quality rules, lineage, and **AI-agent access** via MCP server. **Best for**: teams wanting a modern metadata platform with AI-agent integration.
 
-- **[Monte Carlo](https://www.montecarlodata.com/)**  
-  **Data observability with consumption-based credit pricing**—**no public per-credit price**; tiers (Start, Scale, Enterprise, Business Critical) differ in caps and features [citation:25]. **Consumption rates are public**: **Table Monitors 1.75 credits/day** for first 1,000 tables, sliding to **0.010 past 10,000**; **Query Performance Monitors flat 20 credits/day** [citation:25]. **Independent estimates**: real annual contracts **$50,000–$300,000+** [citation:25]. **Best for**: enterprises wanting automated data quality monitoring—accepting opaque per-credit pricing.
+- **[dbt Core](https://github.com/dbt-labs/dbt-core)** [![GitHub stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+  **Open-source data transformation framework** (Apache 2.0)—enables analytics engineers to transform data in warehouses using modular SQL, version control, and schema tests. **Best for**: teams wanting code-first SQL modeling and automated schema testing.
 
-## Open-Source GitHub Projects
+- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
+  **Open-source AI data catalog** (Apache 2.0)—originally built at LinkedIn, powers data discovery at thousands of organizations. **Capabilities**: unified metadata graph, real-time streaming or batch ingestion, GraphQL/OpenAPI APIs, Python/Java SDKs, CLI tools, and business glossary linked to technical lineage. **Best for**: teams wanting a developer-first metadata platform with rich APIs and active community.
 
-- **[Elastic Common Schema (ECS)](https://github.com/elastic/ecs)**  
-  **Open specification for common fields in Elasticsearch**—defines a common set of fields for ingesting data, helping correlate logs, metrics, and security analytics . **Convergence with OpenTelemetry**: In April 2023, Elastic and OpenTelemetry announced their intention to converge ECS and OTel Semantic Conventions into a single standard maintained by OpenTelemetry . **Latest commit**: March 17, 2026—increased total fields limit from 2000 to 2500 . **Best for**: teams wanting a vendor-neutral field naming standard for observability data—accepting that ECS is converging with OTel SemConv.
+- **[CloudEvents](https://github.com/cloudevents/spec)** [![GitHub stars](https://img.shields.io/github/stars/cloudevents/spec?style=social&color=white)](https://github.com/cloudevents/spec/stargazers)  
+  **CNCF-graduated specification for describing event data**—common formats for interoperability across services, platforms, and systems. **Bindings**: AMQP, AVRO, HTTP, JSON, Kafka, MQTT, NATS, Protobuf, Webhook—all v1.0.2. **Best for**: teams building event-driven architectures wanting a standard event envelope.
 
-- **[OpenTelemetry Semantic Conventions](https://github.com/open-telemetry/semantic-conventions)**  
-  **Standard naming for spans, metrics, and attributes**—defines conventions for HTTP, database, messaging, RPC, and custom telemetry [citation:2]. **Naming rules**: lowercase, dot-namespaced (`service.version`), snake_case inside multi-word components (`http.response.status_code`); pluralize attributes only when holding several entities [citation:2]. **Stability**: v1.44.0—HTTP spans and duration metrics Stable; Generative AI moved to separate repository [citation:2]. **Best for**: teams instrumenting applications with OpenTelemetry wanting standardized attribute names—accepting that conventions are still evolving in some domains.
+- **[Amundsen](https://github.com/amundsen-io/amundsen)** [![GitHub stars](https://img.shields.io/github/stars/amundsen-io/amundsen?style=social&color=white)](https://github.com/amundsen-io/amundsen/stargazers)  
+  **Data discovery and metadata engine**—"Google search for data" using page-rank style search based on usage patterns. **Connectors**: Amazon Athena, Redshift, BigQuery, Hive, PostgreSQL, Snowflake, dbt, Kafka Schema Registry, and more. **Best for**: teams wanting usage-based data discovery with broad table connectors.
 
-- **[CloudEvents](https://github.com/cloudevents/spec)**  
-  **CNCF-graduated specification for describing event data**—common formats for interoperability across services, platforms, and systems . **Graduated**: CNCF sandbox May 2018, incubator Oct 2019, **graduated Jan 2024** . **Bindings**: AMQP, AVRO, HTTP, JSON, Kafka, MQTT, NATS, Protobuf, Webhook—all v1.0.2 . **SDKs**: C#/.NET, Kotlin, PHP . **Best for**: teams building event-driven architectures wanting a standard event envelope—accepting that not all producers generate CloudEvents by default.
+- **[OpenLineage](https://github.com/OpenLineage/OpenLineage)** [![GitHub stars](https://img.shields.io/github/stars/OpenLineage/OpenLineage?style=social&color=white)](https://github.com/OpenLineage/OpenLineage/stargazers)  
+  **Open lineage specification with JSON Schema and OpenAPI**—captures Run Events, Jobs, and Datasets with facets for extensibility. **Best for**: teams wanting vendor-neutral lineage capture across data pipelines.
 
-- **[OpenLineage](https://github.com/OpenLineage/OpenLineage)**  
-  **Open lineage specification with JSON Schema and OpenAPI**—captures Run Events, Jobs, and Datasets with facets for extensibility [citation:6]. **Core concepts**: **Run Event** (observed state of a job run—START and COMPLETE/FAIL/ABORT required); **Job** (process definition consuming/producing datasets); **Dataset** (abstract data representation with unique name within datasource namespace) [citation:6]. **Facets**: Job, Dataset, Input, Output—custom facets use distinct prefixes to avoid collision [citation:6]. **Best for**: teams wanting vendor-neutral lineage capture—accepting that emitting lineage requires instrumenting jobs.
+- **[Open Data Contract Standard (ODCS)](https://github.com/bitol-io/open-data-contract-standard)** [![GitHub stars](https://img.shields.io/github/stars/bitol-io/open-data-contract-standard?style=social&color=white)](https://github.com/bitol-io/open-data-contract-standard/stargazers)  
+  **Apache 2.0 data contract standard** under Linux Foundation AI & Data (graduated project)—machine-readable, version-controlled agreements between data producers and consumers with official JSON Schema validation. **Best for**: teams wanting machine-readable data contracts with SLA and quality guarantees.
 
-- **[Open Data Contract Standard (ODCS)](https://github.com/bitol-io/open-data-contract-standard)**  
-  **Apache 2.0 data contract standard** under Linux Foundation AI & Data (graduated project)—machine-readable, version-controlled agreements between data producers and consumers [citation:5]. **Current version**: v3.2.0 "Peter Flook" [citation:5]. **Blocks**: **Fundamentals and Schema required**; Context, Data quality, Pricing, Infrastructure, Security, SLA, Team, Support, Authoritative definitions, Tags, Custom properties optional [citation:5]. **Infrastructure support**: Snowflake, BigQuery, Databricks, PostgreSQL, Kafka, S3, Apache Iceberg, SAP HANA, Exasol, Teradata [citation:5]. **Validation**: official JSON Schema published with every release; published at SchemaStore.org [citation:5]. **Best for**: teams wanting machine-readable data contracts with SLA and quality guarantees—accepting that adoption requires producer/consumer coordination.
+- **[Elastic Common Schema (ECS)](https://github.com/elastic/ecs)** [![GitHub stars](https://img.shields.io/github/stars/elastic/ecs?style=social&color=white)](https://github.com/elastic/ecs/stargazers)  
+  **Open specification for common fields in Elasticsearch**—defines a common set of fields for ingesting data, helping correlate logs, metrics, and security analytics. Converging with OpenTelemetry Semantic Conventions. **Best for**: teams wanting a vendor-neutral field naming standard for observability data.
 
-- **[Amundsen](https://github.com/amundsen-io/amundsen)**  
-  **Data discovery and metadata engine**—"Google search for data" using page-rank style search based on usage patterns . **Architecture**: frontend (Flask/React), search (Elasticsearch), metadata (Neo4j or Apache Atlas), databuilder (ingestion library), common, gremlin (Neptune), rds (relational backend) . **Connectors**: Amazon Athena, Redshift, BigQuery, Hive, PostgreSQL, Snowflake, dbt, Kafka Schema Registry, and more . **Lineage granularity**: scored **4** in a 2024 evaluation—but **no support for business lineage** [citation:21]. **Best for**: teams wanting usage-based data discovery with broad table connectors—accepting no business lineage visualization.
-
-- **[DataHub](https://github.com/datahub-project/datahub)**  
-  **Open-source AI data catalog** (Apache 2.0)—originally built at LinkedIn, powers data discovery at thousands of organizations [citation:15]. **Capabilities**: unified metadata graph, real-time streaming or batch ingestion, GraphQL/OpenAPI APIs, Python/Java SDKs, CLI tools [citation:15]. **Lineage granularity**: scored **3** in 2024 evaluation; **business glossary can be created and linked to technical lineage** [citation:21]. **Deployment**: Docker quickstart (8GB+ RAM), Kubernetes (Helm), or managed DataHub Cloud [citation:15]. **Best for**: teams wanting a developer-first metadata platform with rich APIs and active community—accepting operational complexity for self-hosting.
-
-- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)**  
-  **Open context layer for data and AI** (Apache 2.0)—**16,015 GitHub stars**, unified metadata store for discovery, collaboration, and governance [citation:22]. **Capabilities**: centralized metadata store, data quality rules, lineage, and **AI-agent access** via MCP server [citation:29]. **Version 1.12**: programmatic AI access, standardized data quality rules, GitHub Metadata Sink (beta) for version-controlled metadata [citation:29]. **Best for**: teams wanting a modern metadata platform with AI-agent integration—accepting that it is a younger project than DataHub.
+- **[OpenTelemetry Semantic Conventions](https://github.com/open-telemetry/semantic-conventions)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/semantic-conventions?style=social&color=white)](https://github.com/open-telemetry/semantic-conventions/stargazers)  
+  **Standard naming for spans, metrics, and attributes**—defines conventions for HTTP, database, messaging, RPC, and custom telemetry. **Best for**: teams instrumenting applications with OpenTelemetry wanting standardized attribute names.
 
 ### Additional Strong Open-Source Options
 
@@ -77,7 +84,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 **Frameworks for building custom systems**: For **field naming standardization across observability signals**, **ECS** and **OpenTelemetry Semantic Conventions** provide converging standards—with ECS converging into OTel SemConv [citation:2]. For **event envelope standardization**, **CloudEvents** provides CNCF-graduated bindings across AMQP, Kafka, MQTT, HTTP, and more . For **lineage capture**, **OpenLineage** provides a JSON Schema and OpenAPI spec with facet extensibility [citation:6]. For **data contracts with SLA and quality guarantees**, **ODCS** provides a machine-readable YAML standard with JSON Schema validation [citation:5]. For **metadata discovery and cataloging**, **DataHub** and **OpenMetadata** provide unified metadata graphs with APIs and AI-agent access [citation:15][citation:22]. **No open-source specification provides managed schema enforcement**—dbt Cloud and Snowflake provide governed semantic layers and schema evolution tooling; open-source specifications provide the standards that tools implement.
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
@@ -86,7 +93,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 Star the repo if you find it useful!
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - **Specifications vs. platforms are distinct**: **ECS**, **OpenTelemetry Semantic Conventions**, **CloudEvents**, **OpenLineage**, and **ODCS** are **open specifications**—they define standards that tools implement. **dbt Cloud**, **Snowflake**, and **Databricks** are **platforms** that provide governed semantic layers and schema enforcement. **DataHub**, **OpenMetadata**, and **Amundsen** are **metadata platforms** that implement these standards. These solve different problems and are often combined.
@@ -95,6 +102,18 @@ Star the repo if you find it useful!
 - **Segment's MTU pricing can surprise**: A 50,000-MTU app pays **$575/month**, not $120—the flat tier covers only 20% of usage [citation:12]. If most traffic is anonymous visitors who never log in, the MTU count tracks marketing reach, not customer count [citation:12].
 - **Monte Carlo's per-credit price is not public**: Consumption rates are published (1.75 credits/day for first 1,000 table monitors), but **the dollar price per credit is not**—third-party estimates put annual contracts at **$50,000–$300,000+** [citation:25]. Compute your daily credit burn before the sales call [citation:25].
 - **OpenMetadata is a younger project than DataHub**: 16,015 GitHub stars vs. DataHub's larger community—but it has active development and AI-agent integration [citation:22][citation:29]. Evaluate maturity against your requirements.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Unified-Data-Schema-Modeling&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Unified-Data-Schema-Modeling&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Unified Data Schema & Modeling**! If you find this curated list helpful, please **star**, **fork**, and **share** the repository with your team.
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ff69b4?style=for-the-badge&logo=github)](https://github.com/sponsors/ishandutta2007)
 
 ---
 
